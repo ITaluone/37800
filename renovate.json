@@ -1,1 +1,10 @@
-{}
+{
+    "packageRules": [
+        {
+            "matchPackageNames": [
+                "/AutoMapper/"
+            ],
+            "allowedVersions": "< 15.0.0"
+        }
+    ]
+}
